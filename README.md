@@ -4,7 +4,7 @@
 
 [Open my portfolio](https://mehrdadfani.github.io/) · [Download my CV](./Mehrdad-Fani-Disfani-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/mehrdad-fani-disfani-b50a34208/)
 
-I develop firmware for connected devices and coordinate engineering teams across Italy, China and Turkey. At Haier Europe, I review validation results and decide which builds are ready for production.
+At Haier Europe, I develop firmware for connected devices and decide which builds are ready for production. I coordinate six engineers in Italy and collaborate with teams and suppliers in China and Turkey.
 
 ## Selected work
 
